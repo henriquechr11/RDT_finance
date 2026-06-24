@@ -185,7 +185,7 @@ body {
   align-items: center;
   justify-content: center;
   position: relative;
-  background: url('/src/assets/services-bg.jpg') center/cover no-repeat;
+  background: url('/assets/services-bg.jpg') center/cover no-repeat;
   overflow: hidden;
   padding: 0;
 }

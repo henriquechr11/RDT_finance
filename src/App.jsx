@@ -122,7 +122,7 @@ function App() {
       <header className={`header ${scrolled ? 'scrolled' : ''}`}>
         <div className="header-container">
           <a href="#home" className="logo" onClick={(e) => { e.preventDefault(); scrollToSection('#home') }}>
-            <img src="/src/assets/Logo-Original1-1-1.png" alt="RDT Finance" />
+            <img src="/assets/Logo-Original1-1-1.png" alt="RDT Finance" />
           </a>
 
           <nav className={`nav ${isMenuOpen ? 'open' : ''}`}>
@@ -226,7 +226,7 @@ function App() {
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.6 }}
             >
-              <img src="/src/assets/Fotos1.jpg" alt="RDT Finance Team" />
+              <img src="/assets/Fotos1.jpg" alt="RDT Finance Team" />
               <div className="about-image-overlay"></div>
             </motion.div>
 
@@ -384,7 +384,7 @@ function App() {
                 whileHover={{ y: -10 }}
               >
                 <div className="blog-image">
-                  <img src={`/src/assets/${post.image}`} alt={post.title} />
+                  <img src={`/assets/${post.image}`} alt={post.title} />
                 </div>
                 <div className="blog-content">
                   <h3>{post.title}</h3>
@@ -497,7 +497,7 @@ function App() {
         <div className="container">
           <div className="footer-grid">
             <div className="footer-brand">
-              <img src="/src/assets/Logo-Original1-1-1.png" alt="RDT Finance" className="footer-logo" />
+              <img src="/assets/Logo-Original1-1-1.png" alt="RDT Finance" className="footer-logo" />
               <p>Educando brasileiros para a independência financeira através de investimentos conscientes.</p>
             </div>
 
